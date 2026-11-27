@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(14, 14, 14);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: antiquewhite;
+    text-align: center;
+}
+a {
+    color: antiquewhite;
+    text-align: left;
+}
+p {
+    color: antiquewhite;
+}
